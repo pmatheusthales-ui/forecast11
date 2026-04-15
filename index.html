@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forecast Inbound Penske</title>
+
+  <!-- CSS -->
+  <link rel="stylesheetbody>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Forecast Inbound Penske</h1>
+        <p class="subtitle">Dashboard gerencial • visual clean • leitura rápida</p>
+      </div>
+
+      <div class="actions">
+        <div class="chip">
+          <span class="dot"></span>
+          <span id="lastUpdateText">Última atualização: --</span>
+        </div>
+
+        <div class="viewToggle">
+          <span class="viewLabel" id="viewLabel">Modo: Executivo</span>
+          <label class="switch">
+            <input type="checkbox" id="modeToggle" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <button id="btnPptMode">Modo PPT</button>
+        <button id="btnLoadDemo">Atualizar (demo)</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section>
+
+        <!-- TOTAL -->
+        <div class="kpiRow">
+          <div>
+            <article class="card totalCard cardBlueAccent">
+              <div class="totalTitleRow">
+                <div class="label">Total provisionado (planejado)</div>
+                <span class="pill" id="periodPill">Período: --</span>
+              </div>
+
+              <div class="value">
+                <span id="totalValue">0</span><span class="unit">peças</span>
+                <span class="sep">—</span>
+                <span id="totalMoney" class="money">R$ 0,00</span>
+              </div>
+            </article>
+
+            <div class="dailyTiles">
+              <div class="dTile">
+                <div class="t">Total provisionado por dia</div>
+                <div class="v">
+                  <span id="dailyTotal">—</span><span class="unitSm">peças/dia</span>
+                </div>
+              </div>
+
+              <div class="dTile light">
+                <div class="t">Por dia — Leves (96%)</div>
+                <div class="v">
+                  <span id="dailyLight">—</span><span class="unitSm">peças/dia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KPIs -->
+          <div>
+            <div class="kpiStack">
+              <article class="card kpiMiniCard tone-light">
+                <div class="kpiTitleRow">
+                  <div class="label">Peças Leves</div>
+                  <div class="kpiPct" id="lightShare">0%</div>
+                </div>
+                <div class="value">
+                  <span id="lightValue">0</span><span class="unit">un</span>
+                </div>
+              </article>
+
+              <article class="card kpiMiniCard tone-medium">
+                <div class="kpiTitleRow">
+                  <div class="label">Peças Médias</div>
+                  <div class="kpiPct" id="mediumShare">0%</div>
+                </div>
+                <div class="value">
+                  <span id="mediumValue">0</span><span class="unit">un</span>
+                </div>
+              </article>
+
+              <article class="card kpiMiniCard tone-heavy">
+                <div class="kpiTitleRow">
+                  <div class="label">Peças Pesadas</div>
+                  <div class="kpiPct" id="heavyShare">0%</div>
+                </div>
+                <div class="value">
+                  <span id="heavyValue">0</span><span class="unit">un</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- GAUGE -->
+        <article class="card gaugeCard cardBlueAccent">
+          <div class="cardHeader">
+            <div>
+              <div class="label">Andamento do produzido vs planejado</div>
+              <div class="mini">
+                <span class="pill" id="gaugePeriodPill">Período: --</span>
+                <span class="pill" id="gaugeRefPill">Referência: --</span>
+              </div>
+            </div>
+            <span class="badgeSoft" id="gaugeStatus">Aguardando período</span>
+          </div>
+
+          <div class="gaugeBody">
+            <svg class="gaugeSvg" viewBox="0 0 240 150">
+              <g id="gaugeNeedle" transform="rotate(0 120 120)">
+                <line x1="120" y1="120" x2="46" y2="120"
+                      stroke="rgba(15,23,42,0.85)" stroke-width="3.5"
+                      stroke-linecap="round"></line>
+              </g>
+              <text id="gaugePctText" x="120" y="88" text-anchor="middle">0%</text>
+              <text id="gaugeProducedText" x="120" y="147" text-anchor="middle">0 peças</text>
+            </svg>
+
+            <div class="gTiles">
+              <div class="gTile">
+                <div class="t">Planejado acumulado</div>
+                <div class="v"><span id="plannedPerDay">0</span><span class="unitSm">peças</span></div>
+              </div>
+
+              <div class="gTile">
+                <div class="t">Produzido acumulado</div>
+                <div class="v"><span id="producedAccum">0</span><span class="unitSm">peças</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script</body>
+</html>
